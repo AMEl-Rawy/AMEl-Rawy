@@ -101,7 +101,7 @@ My goal is to become a professional Full-Stack .NET Developer and contribute to 
 
 <p align="center">
 
-<a href="www.linkedin.com/in/adham-mohamed-74320634a">
+<a href="www.linkedin.com/adham-mohamed-74320634a">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
