@@ -10,8 +10,7 @@
 
 # 🚀 About Me
 
-<img align="right" src="https://media.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif" width="220" alt="Coding GIF"/>
-
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" alt="Developer GIF"/>
 I'm a Computer Science student passionate about Software Development and Backend Development.
 
 I'm currently learning Full-Stack .NET through the Digital Egypt Pioneers Initiative (DEPI), where I'm building a solid foundation in software engineering, databases, and backend development.
