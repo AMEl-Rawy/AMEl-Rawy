@@ -24,7 +24,7 @@ I'm **Adham Mohamed**, a **Backend & Full Stack .NET Developer** focused on buil
 
 * **Full Stack .NET & Architecture:** Building layered systems with ASP.NET Core (.NET 10 LTS), Entity Framework Core, SQL Server, and N-Tier Architecture (`Core` / `DAL` / `BLL` / `API`).
 * **DEPI Graduate:** Completed the Full Stack .NET track in the Digital Egypt Pioneers Initiative (**DEPI** — cohort `GIZ5_SWD5_S3`) and built **Zyara**, a home healthcare booking platform.
-* **Active Project:** Co-developing **FCAI Connect | وصّل صوتك**, a student complaints & helpdesk platform under [`FCAI-Connect-Team`](https://github.com/FCAI-Connect-Team).
+* **Active Project:** Co-developing **FCAI Connect | وصّل صوتك**, a student complaints & helpdesk platform under [`FCAI-Connect-Team`](https://github.com/FCAI-Connect).
 * **Technical Writing:** Publishing Arabic & English deep-dives on LinkedIn about C# and .NET internals (CLR, Stack vs. Heap, String immutability / `StringBuilder`, Boxing & Unboxing, Constructors).
 * **Education:** 4th-year student at the Faculty of Computers and Artificial Intelligence (**FCAI**), Sohag University (Expected 2027).
 
