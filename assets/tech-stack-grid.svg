@@ -1,112 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 332" width="920" height="332" role="img" aria-label="Tech Stack Grid">
-<rect x="14" y="14" width="898" height="304" rx="8" fill="#512BD4"/>
-<rect x="6" y="6" width="898" height="304" rx="8" fill="#FFFFFF" stroke="#0B0F19" stroke-width="3.6"/>
-<rect x="26" y="32" width="154" height="48" rx="5" fill="#0B0F19"/>
-<rect x="22" y="28" width="154" height="48" rx="5" fill="#FDE047" stroke="#0B0F19" stroke-width="2.6"/>
-<text x="99.0" y="56" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.8" font-weight="700" fill="#0B0F19">BACKEND &amp; .NET</text>
-<rect x="193" y="31" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="190" y="28" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="197" y="42" width="20" height="20" rx="4" fill="#512BD4" stroke="#0B0F19" stroke-width="1.5"/><text x="207" y="55.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.8" font-weight="700" fill="#FFFFFF">C#</text>
-<text x="221" y="56" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">C#</text>
-<rect x="310" y="31" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="307" y="28" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="314" y="42" width="20" height="20" rx="4" fill="#7C3AED" stroke="#0B0F19" stroke-width="1.5"/><text x="324" y="55.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.5" font-weight="700" fill="#FACC15">.N</text>
-<text x="338" y="56" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">.NET 10</text>
-<rect x="427" y="31" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="424" y="28" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="431" y="42" width="20" height="20" rx="4" fill="#512BD4" stroke="#0B0F19" stroke-width="1.5"/><text x="441" y="55.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">AS</text>
-<text x="455" y="56" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">ASP.NET</text>
-<rect x="544" y="31" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="541" y="28" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="548" y="42" width="20" height="20" rx="4" fill="#0D1117" stroke="#0B0F19" stroke-width="1.5"/><text x="558" y="55.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="9.0" font-weight="700" fill="#FACC15">{}</text>
-<text x="572" y="56" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">Web API</text>
-<rect x="661" y="31" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="658" y="28" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="665" y="42" width="20" height="20" rx="4" fill="#7C3AED" stroke="#0B0F19" stroke-width="1.5"/><text x="675" y="55.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">@</text>
-<text x="689" y="56" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">MVC Razor</text>
-<rect x="778" y="31" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="775" y="28" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="782" y="42" width="20" height="20" rx="4" fill="#312E81" stroke="#0B0F19" stroke-width="1.5"/><text x="792" y="55.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">EF</text>
-<text x="806" y="56" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">EF Core</text>
-<rect x="26" y="100" width="154" height="48" rx="5" fill="#0B0F19"/>
-<rect x="22" y="96" width="154" height="48" rx="5" fill="#C4B5FD" stroke="#0B0F19" stroke-width="2.6"/>
-<text x="99.0" y="124" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.8" font-weight="700" fill="#0B0F19">DATABASE &amp; DATA</text>
-<rect x="193" y="99" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="190" y="96" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="197" y="110" width="20" height="20" rx="4" fill="#B91C1C" stroke="#0B0F19" stroke-width="1.5"/><text x="207" y="123.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">DB</text>
-<text x="221" y="124" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">SQL Server</text>
-<rect x="310" y="99" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="307" y="96" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="314" y="110" width="20" height="20" rx="4" fill="#DC2626" stroke="#0B0F19" stroke-width="1.5"/><text x="324" y="123.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">Q</text>
-<text x="338" y="124" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">SQL</text>
-<rect x="427" y="99" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="424" y="96" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="431" y="110" width="20" height="20" rx="4" fill="#4338CA" stroke="#0B0F19" stroke-width="1.5"/><text x="441" y="123.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">LQ</text>
-<text x="455" y="124" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">LINQ</text>
-<rect x="544" y="99" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="541" y="96" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="548" y="110" width="20" height="20" rx="4" fill="#6D28D9" stroke="#0B0F19" stroke-width="1.5"/><text x="558" y="123.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">MG</text>
-<text x="572" y="124" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">Migrations</text>
-<rect x="661" y="99" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="658" y="96" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="665" y="110" width="20" height="20" rx="4" fill="#991B1B" stroke="#0B0F19" stroke-width="1.5"/><text x="675" y="123.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">SS</text>
-<text x="689" y="124" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">SSMS</text>
-<rect x="778" y="99" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="775" y="96" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="782" y="110" width="20" height="20" rx="4" fill="#0F766E" stroke="#0B0F19" stroke-width="1.5"/><text x="792" y="123.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">ER</text>
-<text x="806" y="124" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">Schema</text>
-<rect x="26" y="168" width="154" height="48" rx="5" fill="#0B0F19"/>
-<rect x="22" y="164" width="154" height="48" rx="5" fill="#BAE6FD" stroke="#0B0F19" stroke-width="2.6"/>
-<text x="99.0" y="192" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.8" font-weight="700" fill="#0B0F19">FRONTEND &amp; CORE</text>
-<rect x="193" y="167" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="190" y="164" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="197" y="178" width="20" height="20" rx="4" fill="#EA580C" stroke="#0B0F19" stroke-width="1.5"/><text x="207" y="191.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">H5</text>
-<text x="221" y="192" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">HTML5</text>
-<rect x="310" y="167" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="307" y="164" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="314" y="178" width="20" height="20" rx="4" fill="#2563EB" stroke="#0B0F19" stroke-width="1.5"/><text x="324" y="191.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">C3</text>
-<text x="338" y="192" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">CSS3</text>
-<rect x="427" y="167" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="424" y="164" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="431" y="178" width="20" height="20" rx="4" fill="#EAB308" stroke="#0B0F19" stroke-width="1.5"/><text x="441" y="191.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.5" font-weight="700" fill="#0B0F19">JS</text>
-<text x="455" y="192" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">JavaScript</text>
-<rect x="544" y="167" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="541" y="164" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="548" y="178" width="20" height="20" rx="4" fill="#1D4ED8" stroke="#0B0F19" stroke-width="1.5"/><text x="558" y="191.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">C+</text>
-<text x="572" y="192" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">C++</text>
-<rect x="661" y="167" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="658" y="164" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="665" y="178" width="20" height="20" rx="4" fill="#0D9488" stroke="#0B0F19" stroke-width="1.5"/><text x="675" y="191.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">OO</text>
-<text x="689" y="192" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">OOP</text>
-<rect x="778" y="167" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="775" y="164" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="782" y="178" width="20" height="20" rx="4" fill="#0D1117" stroke="#0B0F19" stroke-width="1.5"/><text x="792" y="191.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#C4B5FD">3T</text>
-<text x="806" y="192" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">N-Tier</text>
-<rect x="26" y="236" width="154" height="48" rx="5" fill="#0B0F19"/>
-<rect x="22" y="232" width="154" height="48" rx="5" fill="#A7F3D0" stroke="#0B0F19" stroke-width="2.6"/>
-<text x="99.0" y="260" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.8" font-weight="700" fill="#0B0F19">TOOLS &amp; WORKFLOW</text>
-<rect x="193" y="235" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="190" y="232" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="197" y="246" width="20" height="20" rx="4" fill="#F05032" stroke="#0B0F19" stroke-width="1.5"/><text x="207" y="259.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">GT</text>
-<text x="221" y="260" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">Git</text>
-<rect x="310" y="235" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="307" y="232" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="314" y="246" width="20" height="20" rx="4" fill="#0D1117" stroke="#0B0F19" stroke-width="1.5"/><text x="324" y="259.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">GH</text>
-<text x="338" y="260" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">GitHub</text>
-<rect x="427" y="235" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="424" y="232" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="431" y="246" width="20" height="20" rx="4" fill="#512BD4" stroke="#0B0F19" stroke-width="1.5"/><text x="441" y="259.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">VS</text>
-<text x="455" y="260" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">Visual Studio</text>
-<rect x="544" y="235" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="541" y="232" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="548" y="246" width="20" height="20" rx="4" fill="#0284C7" stroke="#0B0F19" stroke-width="1.5"/><text x="558" y="259.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">VC</text>
-<text x="572" y="260" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">VS Code</text>
-<rect x="661" y="235" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="658" y="232" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="665" y="246" width="20" height="20" rx="4" fill="#15803D" stroke="#0B0F19" stroke-width="1.5"/><text x="675" y="259.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">UT</text>
-<text x="689" y="260" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">Unit Testing</text>
-<rect x="778" y="235" width="110" height="48" rx="5" fill="#0B0F19"/>
-<rect x="775" y="232" width="110" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
-<rect x="782" y="246" width="20" height="20" rx="4" fill="#EA580C" stroke="#0B0F19" stroke-width="1.5"/><text x="792" y="259.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">3D</text>
-<text x="806" y="260" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0B0F19">Blender</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="Tech Stack Grid">
+  <title>Adham Mohamed — Tech Stack</title>
+  <rect x="14" y="14" width="898" height="354" rx="8" fill="#512BD4"/>
+  <rect x="6" y="6" width="898" height="354" rx="8" fill="#FFFFFF" stroke="#0B0F19" stroke-width="3.6"/>
+  <rect x="28" y="33" width="172" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="24" y="29" width="172" height="48" rx="5" fill="#FDE047" stroke="#0B0F19" stroke-width="2.6"/>
+  <text x="110.0" y="57.0" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.6" font-weight="700" fill="#0B0F19">BACKEND &amp; .NET</text>
+  <rect x="215.0" y="32" width="127.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="212.0" y="29" width="127.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="254.9" y="43.0" width="20" height="20" rx="4" fill="#512BD4" stroke="#0B0F19" stroke-width="1.5"/><text x="264.9" y="56.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.8" font-weight="700" fill="#FFFFFF">C#</text>
+  <text x="282.9" y="57.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">C#</text>
+  <rect x="350.8" y="32" width="127.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="347.8" y="29" width="127.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="377.7" y="43.0" width="20" height="20" rx="4" fill="#7C3AED" stroke="#0B0F19" stroke-width="1.5"/><text x="387.7" y="56.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.5" font-weight="700" fill="#FACC15">.N</text>
+  <text x="405.7" y="57.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">.NET 10</text>
+  <rect x="486.6" y="32" width="127.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="483.6" y="29" width="127.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="510.0" y="43.0" width="20" height="20" rx="4" fill="#512BD4" stroke="#0B0F19" stroke-width="1.5"/><text x="520.0" y="56.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">AS</text>
+  <text x="538.0" y="57.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">ASP.NET</text>
+  <rect x="622.4" y="32" width="127.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="619.4" y="29" width="127.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="647.3" y="43.0" width="20" height="20" rx="4" fill="#0D1117" stroke="#0B0F19" stroke-width="1.5"/><text x="657.3" y="56.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="9.0" font-weight="700" fill="#FACC15">{}</text>
+  <text x="675.3" y="57.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">Web API</text>
+  <rect x="758.2" y="32" width="127.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="755.2" y="29" width="127.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="784.1" y="43.0" width="20" height="20" rx="4" fill="#312E81" stroke="#0B0F19" stroke-width="1.5"/><text x="794.1" y="56.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">EF</text>
+  <text x="812.1" y="57.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">EF Core</text>
+  <rect x="28" y="97" width="172" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="24" y="93" width="172" height="48" rx="5" fill="#C4B5FD" stroke="#0B0F19" stroke-width="2.6"/>
+  <text x="110.0" y="121.0" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.6" font-weight="700" fill="#0B0F19">DATABASE &amp; DATA</text>
+  <rect x="215.0" y="96" width="105.2" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="212.0" y="93" width="105.2" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="218.0" y="107.0" width="20" height="20" rx="4" fill="#B91C1C" stroke="#0B0F19" stroke-width="1.5"/><text x="228.0" y="120.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">DB</text>
+  <text x="244.0" y="121.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0B0F19">SQL Server</text>
+  <rect x="328.2" y="96" width="105.2" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="325.2" y="93" width="105.2" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="353.2" y="107.0" width="20" height="20" rx="4" fill="#DC2626" stroke="#0B0F19" stroke-width="1.5"/><text x="363.2" y="120.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">Q</text>
+  <text x="379.2" y="121.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0B0F19">SQL</text>
+  <rect x="441.3" y="96" width="105.2" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="438.3" y="93" width="105.2" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="464.4" y="107.0" width="20" height="20" rx="4" fill="#4338CA" stroke="#0B0F19" stroke-width="1.5"/><text x="474.4" y="120.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">LQ</text>
+  <text x="490.4" y="121.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0B0F19">LINQ</text>
+  <rect x="554.5" y="96" width="105.2" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="551.5" y="93" width="105.2" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="557.5" y="107.0" width="20" height="20" rx="4" fill="#6D28D9" stroke="#0B0F19" stroke-width="1.5"/><text x="567.5" y="120.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">MG</text>
+  <text x="583.5" y="121.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0B0F19">Migrations</text>
+  <rect x="667.7" y="96" width="105.2" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="664.7" y="93" width="105.2" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="688.8" y="107.0" width="20" height="20" rx="4" fill="#991B1B" stroke="#0B0F19" stroke-width="1.5"/><text x="698.8" y="120.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">SS</text>
+  <text x="714.8" y="121.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0B0F19">SSMS</text>
+  <rect x="780.8" y="96" width="105.2" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="777.8" y="93" width="105.2" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="795.9" y="107.0" width="20" height="20" rx="4" fill="#0F766E" stroke="#0B0F19" stroke-width="1.5"/><text x="805.9" y="120.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">ER</text>
+  <text x="821.9" y="121.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0B0F19">Schema</text>
+  <rect x="28" y="161" width="172" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="24" y="157" width="172" height="48" rx="5" fill="#FDBA74" stroke="#0B0F19" stroke-width="2.6"/>
+  <text x="110.0" y="185.0" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.6" font-weight="700" fill="#0B0F19">ARCHITECTURE &amp; CORE</text>
+  <rect x="215.0" y="160" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="212.0" y="157" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="262.9" y="171.0" width="20" height="20" rx="4" fill="#0D1117" stroke="#0B0F19" stroke-width="1.5"/><text x="272.9" y="184.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#C4B5FD">NT</text>
+  <text x="290.9" y="185.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">N-Tier</text>
+  <rect x="384.8" y="160" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="381.8" y="157" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="436.6" y="171.0" width="20" height="20" rx="4" fill="#0D9488" stroke="#0B0F19" stroke-width="1.5"/><text x="446.6" y="184.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="7.6" font-weight="700" fill="#FFFFFF">OO</text>
+  <text x="464.6" y="185.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">OOP</text>
+  <rect x="554.5" y="160" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="551.5" y="157" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="607.9" y="171.0" width="20" height="20" rx="4" fill="#1D4ED8" stroke="#0B0F19" stroke-width="1.5"/><text x="617.9" y="184.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">C+</text>
+  <text x="635.9" y="185.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">C++</text>
+  <rect x="724.2" y="160" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="721.2" y="157" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="756.6" y="171.0" width="20" height="20" rx="4" fill="#15803D" stroke="#0B0F19" stroke-width="1.5"/><text x="766.6" y="184.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">UT</text>
+  <text x="784.6" y="185.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">Unit Testing</text>
+  <rect x="28" y="225" width="172" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="24" y="221" width="172" height="48" rx="5" fill="#BAE6FD" stroke="#0B0F19" stroke-width="2.6"/>
+  <text x="110.0" y="249.0" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.6" font-weight="700" fill="#0B0F19">FRONTEND</text>
+  <rect x="215.0" y="224" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="212.0" y="221" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="260.4" y="235.0" width="20" height="20" rx="4" fill="#EA580C" stroke="#0B0F19" stroke-width="1.5"/><text x="270.4" y="248.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">H5</text>
+  <text x="288.4" y="249.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">HTML5</text>
+  <rect x="384.8" y="224" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="381.8" y="221" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="434.1" y="235.0" width="20" height="20" rx="4" fill="#2563EB" stroke="#0B0F19" stroke-width="1.5"/><text x="444.1" y="248.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">C3</text>
+  <text x="462.1" y="249.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">CSS3</text>
+  <rect x="554.5" y="224" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="551.5" y="221" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="590.4" y="235.0" width="20" height="20" rx="4" fill="#EAB308" stroke="#0B0F19" stroke-width="1.5"/><text x="600.4" y="248.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.5" font-weight="700" fill="#0B0F19">JS</text>
+  <text x="618.4" y="249.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">JavaScript</text>
+  <rect x="724.2" y="224" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="721.2" y="221" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="758.6" y="235.0" width="20" height="20" rx="4" fill="#7C3AED" stroke="#0B0F19" stroke-width="1.5"/><text x="768.6" y="248.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">@</text>
+  <text x="786.6" y="249.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">MVC Razor</text>
+  <rect x="28" y="289" width="172" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="24" y="285" width="172" height="48" rx="5" fill="#A7F3D0" stroke="#0B0F19" stroke-width="2.6"/>
+  <text x="110.0" y="313.0" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="10.6" font-weight="700" fill="#0B0F19">TOOLS</text>
+  <rect x="215.0" y="288" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="212.0" y="285" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="270.9" y="299.0" width="20" height="20" rx="4" fill="#F05032" stroke="#0B0F19" stroke-width="1.5"/><text x="280.9" y="312.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">GT</text>
+  <text x="298.9" y="313.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">Git</text>
+  <rect x="384.8" y="288" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="381.8" y="285" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="430.1" y="299.0" width="20" height="20" rx="4" fill="#0D1117" stroke="#0B0F19" stroke-width="1.5"/><text x="440.1" y="312.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">GH</text>
+  <text x="458.1" y="313.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">GitHub</text>
+  <rect x="554.5" y="288" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="551.5" y="285" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="583.4" y="299.0" width="20" height="20" rx="4" fill="#512BD4" stroke="#0B0F19" stroke-width="1.5"/><text x="593.4" y="312.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">VS</text>
+  <text x="611.4" y="313.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">Visual Studio</text>
+  <rect x="724.2" y="288" width="161.8" height="48" rx="5" fill="#0B0F19"/>
+  <rect x="721.2" y="285" width="161.8" height="48" rx="5" fill="#FFFFFF" stroke="#0B0F19" stroke-width="2.2"/>
+  <rect x="765.6" y="299.0" width="20" height="20" rx="4" fill="#0284C7" stroke="#0B0F19" stroke-width="1.5"/><text x="775.6" y="312.2" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Liberation Mono, Consolas, Courier New, monospace" font-size="8.0" font-weight="700" fill="#FFFFFF">VC</text>
+  <text x="793.6" y="313.0" font-family="Segoe UI, Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="11.4" font-weight="700" fill="#0B0F19">VS Code</text>
 </svg>
